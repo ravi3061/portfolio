@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ravi — Full Stack Developer × Cybersecurity × Edtech</title>
+    <meta name="description" content="Portfolio of Ravi, a CS student at CGC University specializing in Web Development, Cybersecurity, and Edtech. Building tech for Bharat.">
+    <meta property="og:title" content="Ravi — Developer Portfolio">
+    <meta property="og:description" content="Full Stack Developer × Cybersecurity Enthusiast × Edtech Builder">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+
+<!-- Navigation -->
+<nav class="nav" id="navbar" aria-label="Main navigation">
+    <div class="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#contact" class="nav-link">Contact</a>
+    </div>
+    <button class="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+    </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+</div>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-pattern"></div>
+    <div class="container">
+        <div class="hero-text">
+            <p class="greeting">Hi, I'm Ravi 👋</p>
+            <h1 class="name">Ravi<span class="highlight">.</span></h1>
+            <p class="role">Full Stack Developer × Cybersecurity Enthusiast × Edtech Builder — crafting purpose-driven tech for Bharat from CGC University, Mohali.</p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">
+                    <i data-lucide="folder-open" style="width:18px;height:18px"></i> View Projects
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <i data-lucide="download" style="width:18px;height:18px"></i> Download Resume
+                </a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="terminal-card">
+                <div class="terminal-header">
+                    <div class="terminal-dot red"></div>
+                    <div class="terminal-dot yellow"></div>
+                    <div class="terminal-dot green"></div>
+                </div>
+                <div class="terminal-line"><span class="prompt">ravi@dev:~$</span> <span class="cmd">whoami</span></div>
+                <div class="terminal-line"><span class="output">CS Student | CGC University, Mohali</span></div>
+                <div class="terminal-line"><span class="prompt">ravi@dev:~$</span> <span class="cmd">cat interests.txt</span></div>
+                <div class="terminal-line"><span class="output">Web Dev · Cybersecurity · Edtech</span></div>
+                <div class="terminal-line"><span class="prompt">ravi@dev:~$</span> <span class="cmd">echo $MISSION</span></div>
+                <div class="terminal-line"><span class="output" id="typing-output"></span><span class="terminal-cursor"></span></div>
+            </div>
+        </div>
+    </div>
+    <div class="scroll-indicator">
+        <i data-lucide="chevron-down" style="width:24px;height:24px"></i>
+    </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section class="about" id="about">
+    <div class="container">
+        <span class="section-label reveal">01 / About</span>
+        <h2 class="section-title reveal">Who I Am</h2>
+        <div class="about-grid">
+            <div class="about-image reveal">
+                <div class="about-image-placeholder">&lt;/&gt;</div>
+            </div>
+            <div class="about-bio">
+                <h3 class="reveal">CS Student. Builder. Community Technologist.</h3>
+                <p class="reveal">I'm a Computer Science student at CGC University, Mohali, passionate about building technology that solves real problems for Indian communities. From tracking free food events to making healthcare safer with AI — I believe code should serve people first.</p>
+                <p class="reveal">My focus areas span web development, cybersecurity, and educational technology. I'm not interested in building the next generic SaaS — I want to build tools that matter to people in Bharat, in their language, on their devices.</p>
+                <div class="stats reveal">
+                    <div class="stat">
+                        <div class="stat-number" data-count="5" data-suffix="+">0</div>
+                        <div class="stat-label">Projects Built</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-count="3" data-suffix="+">0</div>
+                        <div class="stat-label">Certifications</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-count="200" data-suffix="+">0</div>
+                        <div class="stat-label">GitHub Commits</div>
+                    </div>
+                </div>
+                <div class="obsessed reveal">
+                    <h4>🔥 Currently Obsessed With</h4>
+                    <div class="obsessed-tags">
+                        <span class="obsessed-tag">FastAPI</span>
+                        <span class="obsessed-tag">MapMyIndia API</span>
+                        <span class="obsessed-tag">Vibe Coding</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== SKILLS ========== -->
+<section class="skills" id="skills">
+    <div class="container">
+        <span class="section-label reveal">02 / Skills</span>
+        <h2 class="section-title reveal">What I Work With</h2>
+        <div class="bento-grid">
+            <!-- Large card: Primary Stack -->
+            <div class="bento-card large reveal">
+                <h3><i data-lucide="layers" style="width:20px;height:20px"></i> My Primary Stack</h3>
+                <p style="color:var(--text-secondary);margin-bottom:20px;font-size:0.9rem;">The core technologies I reach for on every project, end to end.</p>
+                <div class="stack-flow">
+                    <span class="stack-item">HTML / CSS / JS</span>
+                    <span class="stack-arrow">→</span>
+                    <span class="stack-item">Python</span>
+                    <span class="stack-arrow">→</span>
+                    <span class="stack-item">FastAPI</span>
+                    <span class="stack-arrow">→</span>
+                    <span class="stack-item">Streamlit</span>
+                </div>
+            </div>
+            <!-- Frontend -->
+            <div class="bento-card reveal">
+                <h3><i data-lucide="monitor" style="width:20px;height:20px"></i> Frontend</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">HTML5</span>
+                    <span class="skill-tag">CSS3</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">PWA</span>
+                    <span class="skill-tag">Responsive</span>
+                </div>
+            </div>
+            <!-- Backend -->
+            <div class="bento-card reveal">
+                <h3><i data-lucide="server" style="width:20px;height:20px"></i> Backend</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">FastAPI</span>
+                    <span class="skill-tag">Streamlit</span>
+                    <span class="skill-tag">REST APIs</span>
+                </div>
+            </div>
+            <!-- Security Tools -->
+            <div class="bento-card wide reveal">
+                <h3><i data-lucide="shield" style="width:20px;height:20px"></i> Security Tools</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Burp Suite</span>
+                    <span class="skill-tag">OWASP</span>
+                    <span class="skill-tag">Nmap</span>
+                    <span class="skill-tag">Wireshark</span>
+                    <span class="skill-tag">Bug Bounty</span>
+                    <span class="skill-tag">Web App Sec</span>
+                </div>
+            </div>
+            <!-- Dev Tools -->
+            <div class="bento-card reveal">
+                <h3><i data-lucide="wrench" style="width:20px;height:20px"></i> Dev Tools</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Git</span>
+                    <span class="skill-tag">VS Code</span>
+                    <span class="skill-tag">Linux</span>
+                    <span class="skill-tag">Docker</span>
+                </div>
+            </div>
+            <!-- APIs & Platforms -->
+            <div class="bento-card reveal">
+                <h3><i data-lucide="plug" style="width:20px;height:20px"></i> APIs & Platforms</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Claude API</span>
+                    <span class="skill-tag">MapMyIndia</span>
+                    <span class="skill-tag">GitHub</span>
+                    <span class="skill-tag">Netlify</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== PROJECTS ========== -->
+<section class="projects" id="projects">
+    <div class="container">
+        <span class="section-label reveal">03 / Projects</span>
+        <h2 class="section-title reveal">What I've Built</h2>
+        <div class="projects-grid">
+            <!-- Featured: Bhandara Tracker -->
+            <div class="project-card featured reveal">
+                <div class="project-header">
+                    <i data-lucide="map-pin" style="width:24px;height:24px;color:var(--accent-saffron)"></i>
+                    <span class="project-status status-progress">In Progress</span>
+                </div>
+                <h3>Bhandara Tracker</h3>
+                <p>A real-time community food event tracker with MapMyIndia integration, gamification, photo uploads, and an Indian-aesthetic UI. Helping people find free langar & bhandara events nearby.</p>
+                <div class="project-tech">
+                    <span>HTML / CSS / JS</span>
+                    <span>MapMyIndia API</span>
+                    <span>Geolocation</span>
+                    <span>PWA</span>
+                </div>
+                <div class="project-links">
+                    <a href="#" class="project-link"><i data-lucide="github" style="width:16px;height:16px"></i> GitHub</a>
+                    <a href="#" class="project-link"><i data-lucide="external-link" style="width:16px;height:16px"></i> Live Demo</a>
+                </div>
+            </div>
+            <!-- Ancient vs AI Medicine -->
+            <div class="project-card reveal">
+                <div class="project-header">
+                    <i data-lucide="book-open" style="width:24px;height:24px;color:var(--accent-teal)"></i>
+                    <span class="project-status status-live">Live</span>
+                </div>
+                <h3>Ancient vs AI Medicine</h3>
+                <p>An Edtech platform comparing Ayurveda with AI-powered medicine, featuring a bilingual chatbot (Hindi/English) and progressive web app support.</p>
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>Claude API</span>
+                    <span>PWA</span>
+                </div>
+                <div class="project-links">
+                    <a href="#" class="project-link"><i data-lucide="github" style="width:16px;height:16px"></i> GitHub</a>
+                    <a href="#" class="project-link"><i data-lucide="external-link" style="width:16px;height:16px"></i> Live Demo</a>
+                </div>
+            </div>
+            <!-- Med-Safe-AI -->
+            <div class="project-card reveal">
+                <div class="project-header">
+                    <i data-lucide="heart-pulse" style="width:24px;height:24px;color:var(--accent-teal)"></i>
+                    <span class="project-status status-completed">Completed</span>
+                </div>
+                <h3>Med-Safe-AI</h3>
+                <p>A health safety AI assistant built with FastAPI and Streamlit — checks drug interactions, analyzes prescriptions, and predicts emergency risks.</p>
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>FastAPI</span>
+                    <span>Streamlit</span>
+                </div>
+                <div class="project-links">
+                    <a href="#" class="project-link"><i data-lucide="github" style="width:16px;height:16px"></i> GitHub</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== ACHIEVEMENTS ========== -->
+<section class="achievements" id="achievements">
+    <div class="container">
+        <span class="section-label reveal">04 / Achievements</span>
+        <h2 class="section-title reveal">Certifications & More</h2>
+        <div class="achievements-scroll">
+            <div class="achievement-card reveal">
+                <div class="achievement-icon">🔐</div>
+                <h3>Bug Bounty & Web App Security</h3>
+                <div class="issuer">Workshop Certificate</div>
+                <p>Completed hands-on workshop on web application security testing, OWASP Top 10, and ethical bug bounty methodology.</p>
+            </div>
+            <div class="achievement-card reveal">
+                <div class="achievement-icon">🌐</div>
+                <h3>Web Development Foundations</h3>
+                <div class="issuer">Online Certification</div>
+                <p>Comprehensive certification covering modern HTML, CSS, JavaScript, and responsive design practices.</p>
+            </div>
+            <div class="achievement-card reveal">
+                <div class="achievement-icon">🐍</div>
+                <h3>Python & FastAPI Development</h3>
+                <div class="issuer">Self-Paced Course</div>
+                <p>Deep dive into Python backend development with FastAPI, REST APIs, and asynchronous programming patterns.</p>
+            </div>
+            <div class="achievement-card reveal">
+                <div class="achievement-icon">💻</div>
+                <h3>Active GitHub Contributor</h3>
+                <div class="issuer">GitHub Profile</div>
+                <p>200+ commits across multiple repositories. Consistently building and shipping real-world projects.</p>
+            </div>
+            <div class="achievement-card reveal">
+                <div class="achievement-icon">📱</div>
+                <h3>Progressive Web App Development</h3>
+                <div class="issuer">Project-Based Learning</div>
+                <p>Built multiple PWAs with offline support, service workers, and mobile-first design for Indian users.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="contact" id="contact">
+    <div class="contact-pattern"></div>
+    <div class="container">
+        <span class="section-label reveal">05 / Contact</span>
+        <h2 class="section-title reveal">Let's Build Something for Bharat</h2>
+        <form class="contact-form reveal" action="https://formspree.io/f/your-form-id" method="POST">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Tell me about your idea..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">
+                <i data-lucide="send" style="width:18px;height:18px"></i> Send Message
+            </button>
+        </form>
+        <div class="contact-socials reveal">
+            <a href="https://github.com/" target="_blank" class="social-btn" aria-label="GitHub">
+                <i data-lucide="github" style="width:20px;height:20px"></i>
+            </a>
+            <a href="https://linkedin.com/" target="_blank" class="social-btn" aria-label="LinkedIn">
+                <i data-lucide="linkedin" style="width:20px;height:20px"></i>
+            </a>
+            <a href="mailto:ravi@example.com" class="social-btn" aria-label="Email">
+                <i data-lucide="mail" style="width:20px;height:20px"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-left">© 2025 Ravi. Built with 🧡</div>
+        <div class="footer-center">ravi@dev:~$ <span class="terminal-cursor"></span></div>
+        <div class="footer-right">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
